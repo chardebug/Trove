@@ -8,6 +8,7 @@ Trove can be downloaded as an executable or built. Downloading as an executable 
 ## Windows
 ### Downloading the executable
 To download the executable, find the package matching your operating system and architecture on Trove's GitHub Releases page and download the associated package.\
+After downloading the zip file, unzip it, find the Trove executable, and run it to use Trove.\
 Currently, the only available package is for Windows x64.
 ### Building from Source
 The following dependencies are required to build Trove from source on Windows:
