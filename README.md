@@ -30,6 +30,8 @@ The following dependencies are required to build Trove from source on Linux:
 
 The VLC development package name varies by distribution. Refer to your distribution's package manager for the appropriate package.
 
+In addition to the dependencies, make sure you have any graphics drivers or multimedia codecs necessary for video support. Missing these may cause issues with playing some videos. Codec availability may vary by distribution. 
+
 After installing dependencies, clone Trove's GitHub repository.
 
 To build and run Trove, simply enter the following from Trove's directory:
