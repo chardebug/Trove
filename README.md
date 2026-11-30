@@ -13,7 +13,7 @@ Currently, the only available package is for Windows x64.
 The following dependencies are required to build Trove from source on Windows:
 - .NET 10.0 SDK
 
-After installing dependencies, clone Trove's GitHub repository.
+After installing dependencies, clone Trove's GitHub repository OR download the "Source code" from one of the releases.
 
 To build and run Trove, simply enter the following from Trove's directory:
 ```bash
@@ -32,7 +32,7 @@ The VLC development package name varies by distribution. Refer to your distribut
 
 In addition to the dependencies, make sure you have any graphics drivers or multimedia codecs necessary for video support. Missing these may cause issues with playing some videos. Codec availability may vary by distribution. 
 
-After installing dependencies, clone Trove's GitHub repository.
+After installing dependencies, clone Trove's GitHub repository OR download the "Source code" from one of the releases.
 
 To build and run Trove, simply enter the following from Trove's directory:
 ```bash
@@ -48,7 +48,7 @@ The following dependencies are required to build Trove from source on MacOS:
 - .NET 10.0 SDK
 - VLC
 
-After installing dependencies, clone Trove's GitHub repository.
+After installing dependencies, clone Trove's GitHub repository OR download the "Source code" from one of the releases.
 
 To build and run Trove, simply enter the following from Trove's directory:
 ```bash
